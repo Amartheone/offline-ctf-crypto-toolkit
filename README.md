@@ -36,13 +36,3 @@ Shows `100%` initialization, the main cipher selection menu, a sample Caesar cip
 
 ### Prerequisites
 - Python 3.13+
-- `pycipher` library
-
-### Installation
-
-```bash
-git clone <your-repository-url>
-cd ctf_crypto
-python3.13 -m venv crypto_env
-source crypto_env/bin/activate
-pip install pycipher
