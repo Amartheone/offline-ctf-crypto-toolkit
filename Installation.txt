@@ -1,0 +1,7 @@
+### Installation
+
+git clone <your-repository-url>
+cd ctf_crypto
+python3.13 -m venv crypto_env
+source crypto_env/bin/activate
+pip install pycipher
